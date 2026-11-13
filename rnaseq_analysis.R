@@ -1,0 +1,10 @@
+library(DESeq2)
+library(data.table)
+library(ggplot2)
+library(pheatmap)
+library(ggrepel)
+library(RColorBrewer)
+dir.create("results", showWarnings = FALSE, recursive = TRUE)
+dir.create("figures", showWarnings = FALSE, recursive = TRUE)
+
+writeLines(capture.output(sessionInfo()), "results/sessionInfo.txt")
